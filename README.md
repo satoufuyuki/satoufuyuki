@@ -21,11 +21,11 @@
 5. 💪 Opened PR [#24](https://github.com/kakushindev/liqueur/pull/24) in [kakushindev/liqueur](https://github.com/kakushindev/liqueur)
 <!--END_SECTION:activity-->
 
-![satoufuyuki's github stats](https://denvercoder1-github-readme-stats.vercel.app/api?username=satoufuyuki&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866)
+![satoufuyuki's github stats](https://github-stats-extended.vercel.app/api?username=satoufuyuki&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866)
 ![satoufuyuki's github stats](https://github-readme-streak-stats.herokuapp.com/?user=satoufuyuki&theme=monokai-metallian&hide_border=true)
 <br />
-![satoufuyuki's github stats](https://activity-graph.herokuapp.com/graph?username=satoufuyuki&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true)
+![satoufuyuki's activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=satoufuyuki&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true)
 
 ### 📚 Top Repository
-  <a href="https://github.com/kakushindev/venti"><img width="282" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=kakushindev&repo=venti&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="github-readme-stats"></a>
-  <a href="https://github.com/kakushindev/sapphire-plugins"><img width="282" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=kakushindev&repo=sapphire-plugins&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="simple-icons"></a>
+  <a href="https://github.com/kakushindev/venti"><img width="282" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=venti&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="venti"></a>
+  <a href="https://github.com/kakushindev/sapphire-plugins"><img width="282" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=sapphire-plugins&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="sapphire-plugins"></a>
