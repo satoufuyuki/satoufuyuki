@@ -29,5 +29,10 @@
 </p>
 
 ### 📚 Top Repository
-  <a href="https://github.com/kakushindev/venti"><img width="282" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=venti&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false&description_lines_count=3" alt="venti"></a>
-  <a href="https://github.com/kakushindev/sapphire-plugins"><img width="282" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=sapphire-plugins&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false&description_lines_count=3" alt="sapphire-plugins"></a>
+<p align="center">
+  <a href="https://github.com/kakushindev/aether"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=aether&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false&description_lines_count=3" alt="aether"></a>
+  <a href="https://github.com/kakushindev/liqueur"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=liqueur&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false&description_lines_count=3" alt="liqueur"></a>
+  <br />
+  <a href="https://github.com/kakushindev/sapphire-plugins"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=sapphire-plugins&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false&description_lines_count=3" alt="sapphire-plugins"></a>
+  <a href="https://github.com/kakushindev/venti"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=venti&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false&description_lines_count=3" alt="venti"></a>
+</p>
