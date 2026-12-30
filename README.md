@@ -21,10 +21,10 @@
 5. 💪 Opened PR [#24](https://github.com/kakushindev/liqueur/pull/24) in [kakushindev/liqueur](https://github.com/kakushindev/liqueur)
 <!--END_SECTION:activity-->
 
-![satoufuyuki's github stats](https://github-stats-extended.vercel.app/api?username=satoufuyuki&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866)
-![satoufuyuki's github stats](https://github-readme-streak-stats.herokuapp.com/?user=satoufuyuki&theme=monokai-metallian&hide_border=true)
+<img width="47.7%" src="https://github-stats-extended.vercel.app/api?username=satoufuyuki&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" alt="satoufuyuki's github stats">
+<img width="50.6%" src="https://github-readme-streak-stats.herokuapp.com/?user=satoufuyuki&theme=monokai-metallian&hide_border=true" alt="satoufuyuki's github streak">
 <br />
-![satoufuyuki's activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=satoufuyuki&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true)
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=satoufuyuki&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" alt="satoufuyuki's activity graph">
 
 ### 📚 Top Repository
   <a href="https://github.com/kakushindev/venti"><img width="282" src="https://github-stats-extended.vercel.app/api/pin/?username=kakushindev&repo=venti&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="venti"></a>
