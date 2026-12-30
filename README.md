@@ -5,7 +5,7 @@
 <br />
 
 <p align="center">
-  <a href="https://twitter.com/zenshibata"><img alt="Twitter" title="Twitter" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://x.com/zenshibata"><img alt="X" title="X" src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
   <a href="https://kakushin.dev" alt="Kakushin">
     <img src="https://img.shields.io/badge/-Discord-7289DA?style=for-the-badge&logoColor=white&logo=discord"/></a>
   <a href="https://www.instagram.com/zenshibata" alt="@zenshibata">
